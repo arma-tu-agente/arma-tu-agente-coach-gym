@@ -1,8 +1,8 @@
-<img src="docs/marca/banner.png" width="100%" alt="Coach gym: tu técnica, corregida en video">
+<img src="docs/marca/banner.png" width="100%" alt="Coach gym: tu técnica, medida en video">
 
 # Coach Gym · Arma tu Agente
 
-**Tu agente mira el video de tu ejercicio y te dice qué corregir.**
+**Tu agente va a mirar el video de tu ejercicio y decirte qué corregir.**
 
 > **Todavía no está el código acá.** Lo estamos preparando. Mientras tanto, puedes partir con los otros.
 
@@ -11,10 +11,10 @@
 <img src="docs/marca/como-se-usa.png" width="100%" alt="1, grábate. 2, tu agente mide tu técnica. 3, corriges.">
 
 - **Grábate** de lado, con el cuerpo entero y el teléfono quieto.
-- **Te mide:** cuenta tus repeticiones y le pone un puntaje a cada una.
-- **Corriges** las 3 cosas que más te conviene mejorar.
+- **Te mide:** cuenta tus repeticiones y, según el ejercicio, les pone un puntaje.
+- **Corriges** hasta 3 cosas, las que más te conviene mejorar.
 
-Orienta tu técnica; no reemplaza a un entrenador ni a un médico.
+Orienta tu técnica; no reemplaza a un entrenador ni a un médico. Si sientes dolor, para.
 
 ## Sigue armando tu agente
 
